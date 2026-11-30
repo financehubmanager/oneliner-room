@@ -1,0 +1,189 @@
+{
+ "slug": "u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802",
+ "provider": "deepseek",
+ "model": "deepseek/deepseek-v4.1-flash:free",
+ "verdict": "WORTH SUBMIT (weak)",
+ "win_rate": 0.5,
+ "n_calls": 4,
+ "total_tokens": 21564,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "OLD",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both are one-line programmer jokes with recognizable bug/ticket/repo details."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's punchline lands on the final words; A's twist is clear but less sharp."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both are readable without footnotes or a second pass."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both sound like spoken anecdotes rather than definitions."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's words all serve the setup and punchline; A's 'at 2 a.m.' is slightly removable."
+       }
+      ],
+      "reason": "B wins because its final-word twist is stronger and its wording is tighter; A is natural but the punchline is less sharp and 'at 2 a.m.' is not doing essential work.",
+      "tokens": 3508
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 3,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "B is a cleaner, more recognizable one-line programmer joke; A's repo/timer image is slightly muddled."
+       },
+       {
+        "criterion": 2,
+        "winner": "tie",
+        "note": "Both land their twist at the final words without telegraphing it."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B is immediately clear; A's 'timer in the repo' is slightly confusing."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "B sounds like a real late-night debugging anecdote; A feels more constructed."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B's words all serve the joke; A's 'in the repo' is unnecessary and muddles the image."
+       }
+      ],
+      "reason": "B wins on the first criterion as the more recognizable and cleaner one-line programmer joke, and it is also clearer and more natural.",
+      "tokens": 5449
+     }
+    ],
+    "avg_margin": 0.5,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 8957
+   }
+  ],
+  [
+   "REF-Oneliner-I",
+   {
+    "x": "NEW",
+    "y": "REF-Oneliner-I",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Oneliner-I"
+      ],
+      "winner": "REF-Oneliner-I",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both are recognizable one-line programmer jokes."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "B's final confession is a sharper, cleaner twist than A's delayed confusion."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "B reads instantly, while A's logic can require a second pass."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both sound like something a programmer would actually say."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "B is tighter; A's setup has slightly more explanatory padding."
+       }
+      ],
+      "reason": "B wins on the twist and clarity: the Stack Overflow confession lands cleanly at the last words, while A's joke is a bit more convoluted.",
+      "tokens": 7061
+     },
+     {
+      "order": [
+       "REF-Oneliner-I",
+       "NEW"
+      ],
+      "winner": "REF-Oneliner-I",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both are one-line programmer jokes recognizable to programmers."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "A's final admission delivers a cleaner reversal; B's twist is slightly more expected from its setup."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both are clear on first read without explanation."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both sound like natural spoken anecdotes."
+       },
+       {
+        "criterion": 5,
+        "winner": "tie",
+        "note": "Both are tightly worded, with no major wasted words."
+       }
+      ],
+      "reason": "Both qualify as one-line programmer jokes, but A's last-word twist is sharper and less telegraphed by its setup, giving it the edge on criterion 2.",
+      "tokens": 5546
+     }
+    ],
+    "avg_margin": -2.0,
+    "winner": "REF-Oneliner-I",
+    "n_calls": 2,
+    "total_tokens": 12607
+   }
+  ]
+ ]
+}
