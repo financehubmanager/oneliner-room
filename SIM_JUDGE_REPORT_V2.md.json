@@ -1,0 +1,189 @@
+{
+ "slug": "u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802",
+ "provider": "gemini",
+ "model": "gemini-3.5-flash",
+ "verdict": "WORTH SUBMIT",
+ "win_rate": 1.0,
+ "n_calls": 4,
+ "total_tokens": 6297,
+ "duels": [
+  [
+   "OLD",
+   {
+    "x": "NEW",
+    "y": "OLD",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "OLD"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries are valid one-line programming jokes that developers relate to."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A delivers a sharper, unexpected twist on the very last word ('screenshot')."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both entries are immediately clear on a single reading."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both sound like genuine anecdotes spoken by developers."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A is slightly tighter with no extraneous words."
+       }
+      ],
+      "reason": "Entry A wins primarily on Criterion 2 because the punchline lands unexpectedly on the very last word ('screenshot'), creating a much sharper twist than Entry B.",
+      "tokens": 1554
+     },
+     {
+      "order": [
+       "OLD",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 2,
+      "deciding_criterion": 2,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "tie",
+        "note": "Both entries are valid one-line programming jokes relatable to developers."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B delivers a sharper, more unexpected twist in its final words ('because the backup was a screenshot')."
+       },
+       {
+        "criterion": 3,
+        "winner": "tie",
+        "note": "Both entries are immediately clear on the first read without needing extra context."
+       },
+       {
+        "criterion": 4,
+        "winner": "tie",
+        "note": "Both sound like natural, authentic developer horror stories shared in conversation."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B is tighter and leaves no unnecessary words, maximizing the comedic punch."
+       }
+      ],
+      "reason": "Entry B wins on Criterion 2 because its final phrase ('because the backup was a screenshot') delivers a much sharper and unexpected twist right at the end compared to Entry A.",
+      "tokens": 1669
+     }
+    ],
+    "avg_margin": 2.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3223
+   }
+  ],
+  [
+   "REF-Thankful-#1",
+   {
+    "x": "NEW",
+    "y": "REF-Thankful-#1",
+    "calls": [
+     {
+      "order": [
+       "NEW",
+       "REF-Thankful-#1"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "A",
+        "note": "Entry A is a genuine one-line programming joke, while Entry B is a heartwarming multi-paragraph story."
+       },
+       {
+        "criterion": 2,
+        "winner": "A",
+        "note": "Entry A delivers a clear punchline twist in the final words ('backup was a screenshot')."
+       },
+       {
+        "criterion": 3,
+        "winner": "A",
+        "note": "Entry A is instantly readable and relatable for programmers on a first read."
+       },
+       {
+        "criterion": 4,
+        "winner": "A",
+        "note": "Entry A sounds like a real story shared naturally by a developer."
+       },
+       {
+        "criterion": 5,
+        "winner": "A",
+        "note": "Entry A is tight and concise, with every word building the punchline."
+       }
+      ],
+      "reason": "Criterion 1 explicitly states that any non-one-line programming joke automatically loses to a programming joke. Entry A is a classic one-line developer joke, while Entry B is an emotional story.",
+      "tokens": 1593
+     },
+     {
+      "order": [
+       "REF-Thankful-#1",
+       "NEW"
+      ],
+      "winner": "NEW",
+      "margin": 5,
+      "deciding_criterion": 1,
+      "per_criterion": [
+       {
+        "criterion": 1,
+        "winner": "B",
+        "note": "Entry B is a valid one-line programming joke, while Entry A is not a programming joke at all."
+       },
+       {
+        "criterion": 2,
+        "winner": "B",
+        "note": "Entry B delivers a strong twist in the final words, whereas Entry A is a serious narrative."
+       },
+       {
+        "criterion": 3,
+        "winner": "B",
+        "note": "Entry B is immediately clear on first read to anyone familiar with tech workplaces."
+       },
+       {
+        "criterion": 4,
+        "winner": "B",
+        "note": "Entry B sounds naturally spoken like an authentic post-mortem confession."
+       },
+       {
+        "criterion": 5,
+        "winner": "B",
+        "note": "Entry B is tightly written with no redundant words."
+       }
+      ],
+      "reason": "Entry B fulfills Criterion 1 as a one-line programming joke, whereas Entry A is an emotional story unrelated to programming, leading to an automatic win for Entry B.",
+      "tokens": 1481
+     }
+    ],
+    "avg_margin": 5.0,
+    "winner": "NEW",
+    "n_calls": 2,
+    "total_tokens": 3074
+   }
+  ]
+ ]
+}
