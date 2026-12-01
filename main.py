@@ -4,11 +4,10 @@ u-mfnakmal-the-one-liner-room-funniest-programmer-joke-c4710802).
 
 Writes exactly one programmer joke, one line, to /output/entry.txt:
 
-    I fixed the bug at 2 a.m. by deleting the line that caused it,
-    then spent three hours figuring out why the app still worked
-    without it.
+    On my first day I dropped the production database, and the restore
+    took four hours because the backup was a screenshot.
 
-The entry text is a fixed constant (135 characters, inside the 1-140
+The entry text is a fixed constant (119 characters, inside the 1-140
 gate); nothing in this file may change it. Python stdlib only — no
 network, no clock, no randomness, no environment input — so every run
 produces the same bytes.
@@ -29,8 +28,8 @@ import os
 import sys
 
 LINE = (
-    "I fixed the bug at 2 a.m. by deleting the line that caused it, "
-    "then spent three hours figuring out why the app still worked without it."
+    "On my first day I dropped the production database, "
+    "and the restore took four hours because the backup was a screenshot."
 )
 
 OUTPUT_DIR = "/output"
